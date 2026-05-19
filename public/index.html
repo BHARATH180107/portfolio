@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bharath | Full-Stack Developer Portfolio</title>
+  <meta name="description"
+    content="Personal portfolio of Bharath — a passionate full-stack developer showcasing modern web projects, skills, and experience." />
+  <meta name="keywords" content="portfolio, full-stack developer, web developer, projects, Bharath" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <!-- ═══════════════════════  CURSOR GLOW  ═══════════════════════ -->
+  <div id="cursor-glow" class="cursor-glow"></div>
+
+  <!-- ═══════════════════════  NAVIGATION  ═══════════════════════ -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#hero" class="nav-link active" data-section="hero">Home</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">
+        <span class="hamburger"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════  HERO  ═══════════════════════ -->
+  <section id="hero" class="hero-section">
+    <div class="hero-bg-effects">
+      <div class="hero-orb hero-orb--1"></div>
+      <div class="hero-orb hero-orb--2"></div>
+      <div class="hero-orb hero-orb--3"></div>
+      <div class="hero-grid"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Available for opportunities
+      </div>
+      <h1 class="hero-title">
+        Hi, I'm <span class="hero-name" id="hero-name">Bharath</span>
+      </h1>
+      <div class="hero-typewriter">
+        <span class="typewriter-prefix">I build&nbsp;</span>
+        <span class="typewriter-text" id="typewriter-text"></span>
+        <span class="typewriter-cursor">|</span>
+      </div>
+      <p class="hero-description" id="hero-description">
+        Passionate full-stack developer crafting beautiful, performant, and user-friendly digital experiences with
+        modern technologies.
+      </p>
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary" id="hero-btn-projects">
+          <span>View My Work</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+        <a href="#contact" class="btn btn-outline" id="hero-btn-contact">
+          <span>Get In Touch</span>
+          <i class="fas fa-paper-plane"></i>
+        </a>
+      </div>
+      <div class="hero-socials">
+        <a href="#" class="social-link" id="social-github" aria-label="GitHub" target="_blank"><i
+            class="fab fa-github"></i></a>
+        <a href="#" class="social-link" id="social-linkedin" aria-label="LinkedIn" target="_blank"><i
+            class="fab fa-linkedin-in"></i></a>
+        <a href="#" class="social-link" id="social-twitter" aria-label="Twitter" target="_blank"><i
+            class="fab fa-twitter"></i></a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-indicator">
+      <div class="scroll-mouse">
+        <div class="scroll-wheel"></div>
+      </div>
+      <span>Scroll Down</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════  ABOUT  ═══════════════════════ -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">&lt;about&gt;</span>
+        <h2 class="section-title">About <span class="gradient-text">Me</span></h2>
+        <p class="section-subtitle">Get to know me a little better</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-image-col reveal-left">
+          <div class="about-image-wrapper">
+            <div class="about-image-frame">
+              <div class="about-avatar-placeholder">
+                <i class="fas fa-user-astronaut"></i>
+              </div>
+            </div>
+            <div class="about-image-decoration"></div>
+          </div>
+          <div class="about-stats">
+            <div class="stat-card">
+              <span class="stat-number" data-count="3">0</span><span class="stat-suffix">+</span>
+              <span class="stat-label">Years Exp.</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-count="20">0</span><span class="stat-suffix">+</span>
+              <span class="stat-label">Projects</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-count="15">0</span><span class="stat-suffix">+</span>
+              <span class="stat-label">Technologies</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content-col reveal-right">
+          <h3 class="about-heading">A Passionate Developer from <span class="gradient-text">India</span></h3>
+          <p class="about-bio" id="about-bio">
+            I'm a passionate full-stack developer with of experience building modern web applications. I
+            specialize in creating beautiful, performant, and user-friendly digital experiences using cutting-edge
+            technologies. Always eager to learn and take on new challenges.
+          </p>
+          <div class="about-details">
+            <div class="detail-item">
+              <i class="fas fa-envelope"></i>
+              <span id="about-email">bharath@example.com</span>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <span id="about-location">India</span>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-briefcase"></i>
+              <span>Open to Work</span>
+            </div>
+            <div class="detail-item">
+              <i class="fas fa-graduation-cap"></i>
+              <span>B.Tech in Computer Science</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary">
+            <span>Let's Talk</span>
+            <i class="fas fa-comments"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════  SKILLS  ═══════════════════════ -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">&lt;skills&gt;</span>
+        <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+        <p class="section-subtitle">Technologies and tools I work with</p>
+      </div>
+
+      <div class="skills-filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="frontend">Frontend</button>
+        <button class="filter-btn" data-filter="backend">Backend</button>
+        <button class="filter-btn" data-filter="database">Database</button>
+        <button class="filter-btn" data-filter="tools">Tools</button>
+      </div>
+
+      <div class="skills-grid" id="skills-grid">
+        <!-- Skills are injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════  PROJECTS  ═══════════════════════ -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">&lt;projects&gt;</span>
+        <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+        <p class="section-subtitle">A selection of my recent work</p>
+      </div>
+
+      <div class="projects-filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="ai">AI / ML</button>
+        <button class="filter-btn" data-filter="mobile">Mobile</button>
+      </div>
+
+      <div class="projects-grid" id="projects-grid">
+        <!-- Projects are injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════  CONTACT  ═══════════════════════ -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">&lt;contact&gt;</span>
+        <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+        <p class="section-subtitle">Have a project in mind? Let's work together!</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <h3>Let's talk about your project</h3>
+          <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.</p>
+
+          <div class="contact-cards">
+            <div class="contact-card">
+              <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <h4>Email</h4>
+                <span id="contact-email">bharath@example.com</span>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="contact-card-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div>
+                <h4>Location</h4>
+                <span id="contact-location">India</span>
+              </div>
+            </div>
+            <div class="contact-card">
+              <div class="contact-card-icon"><i class="fas fa-clock"></i></div>
+              <div>
+                <h4>Availability</h4>
+                <span>Open for freelance &amp; full-time</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-socials">
+            <a href="#" class="social-link" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            <a href="#" class="social-link" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" class="social-link" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+
+        <form class="contact-form reveal-right" id="contact-form">
+          <div class="form-group">
+            <div class="input-wrapper">
+              <i class="fas fa-user"></i>
+              <input type="text" id="form-name" name="name" placeholder="Your Name" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <div class="input-wrapper">
+              <i class="fas fa-envelope"></i>
+              <input type="email" id="form-email" name="email" placeholder="Your Email" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <div class="input-wrapper">
+              <i class="fas fa-tag"></i>
+              <input type="text" id="form-subject" name="subject" placeholder="Subject" />
+            </div>
+          </div>
+          <div class="form-group">
+            <div class="input-wrapper textarea-wrapper">
+              <i class="fas fa-comment-dots"></i>
+              <textarea id="form-message" name="message" placeholder="Your Message" rows="5" required></textarea>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block" id="form-submit">
+            <span>Send Message</span>
+            <i class="fas fa-paper-plane"></i>
+          </button>
+          <div class="form-status" id="form-status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════  FOOTER  ═══════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+
+        <p class="footer-text">Designed &amp; built with <span class="heart">&hearts;</span> by Bharath</p>
+        <p class="footer-copy">&copy; 2026 All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════  BACK TO TOP  ═══════════════════════ -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="js/app.js"></script>
+</body>
+
+</html>
